@@ -1,7 +1,7 @@
 {
   "version": "2.11.9",
   "image": "docker.io/theokeen/caddy-cloudflare",
-  "digest": "sha256:4387891071675e04b16df69f68e6e188e7a77b86c97e6a60dee02758b9d1d8b7",
+  "digest": "sha256:451413dd29e8861e0de1639025c7a041d1e4771e763a7049ef6de4ef2ef118bf",
   "tags": [
     "2.11.9",
     "2.11",
@@ -12,7 +12,7 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "published_at": "2026-11-23T16:15:46.537670+00:00",
-  "source_revision": "18fbbf65c6fb4efe6b6606bca22c0709a2e4a231",
-  "workflow_run": "45213101431"
+  "published_at": "2026-11-30T17:11:01.985254+00:00",
+  "source_revision": "9c16e85d6d4fa99dbf521398c2d36a7159eb9f6d",
+  "workflow_run": "46469380188"
 }
