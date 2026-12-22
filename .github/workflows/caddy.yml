@@ -104,7 +104,7 @@ jobs:
               output.write(f"created={created}\n")
       - name: Enable multi-platform local image storage and attestations
         if: steps.upstream.outputs.rebuild_required == 'true'
-        uses: docker/setup-docker-action@7ec28a010822b4626af4874f9448a4b05ac6f3e5 # v5.6.0
+        uses: docker/setup-docker-action@73d4724fbf5a35e09681793722cf06186c27f833 # v5.8.0
         with:
           daemon-config: |
             {"features": {"containerd-snapshotter": true}}
